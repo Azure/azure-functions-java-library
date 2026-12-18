@@ -12,7 +12,7 @@ This repo contains library for building Azure Java Functions. Visit the [complet
 ### The [v2.x](https://github.com/Azure/azure-functions-java-library/tree/v2.x) branch will be used to make any changes necessary to support v3 extension bundle.
 
 ## azure-functions-maven plugin
-[How to use azure-functions-maven plugin to create, update, deploy and test azure java functions](/learn/modules/develop-azure-functions-app-with-maven-plugin)
+[How to use azure-functions-maven plugin to create, update, deploy and test azure java functions](https://learn.microsoft.com/en-us/training/modules/develop-azure-functions-app-with-maven-plugin/)
 
 ## Prerequisites
 
