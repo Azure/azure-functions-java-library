@@ -123,12 +123,12 @@ Get-ChildItem -Path "./azure-functions-java-worker/target/*" -Include 'azure*' -
 Copy-Item -Path "./azure-functions-java-worker/annotationLib" -Destination "./Azure.Functions.Cli/workers/java/annotationLib" -Recurse -Verbose
 Copy-Item -Path ".\Azure.Functions.Cli" -Destination ".\azure-functions-java-worker\Azure.Functions.Cli" -Recurse
 
-# Updating end to end tests with the new library
-Push-Location -Path "./azure-functions-java-worker/endtoendtests" -StackName libraryDir
-Write-Host "Updating azure-functions-java-worker endtoendtests to use current version of the java library"
+# Updating emulated tests with the new library
+Push-Location -Path "./azure-functions-java-worker/emulatedtests" -StackName libraryDir
+Write-Host "Updating azure-functions-java-worker emulatedtests to use current version of the java library"
 
 cmd.exe /c .\..\..\updateVersions.bat $libraryVersion $pluginVersion
-Write-Host "Building azure-functions-java-worker end to end tests"
+Write-Host "Building azure-functions-java-worker emulated tests"
 cmd.exe /c '.\..\..\mvnBuild.bat'
 StopOnFailedExecution
 Pop-Location -StackName "libraryDir"
